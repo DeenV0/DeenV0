@@ -1,23 +1,27 @@
-# Hi, I’m Kai Vo 👋
+# Kai Vo · Võ Quốc Điền
 
 **IT support · Python · Vietnamese AI evaluation**  
 Ho Chi Minh City, Vietnam
 
-I’m Quoc Dien Vo, an IT graduate from the University of Information Technology in Ho Chi Minh City. I spent over two years helping users troubleshoot Windows, hardware and network issues at PLS. My favorite part of support is figuring out what the evidence actually tells us.
+I’m Quoc Dien Vo, an IT graduate from the University of Information Technology in Ho Chi Minh City. I spent over two years helping users troubleshoot Windows, hardware and network issues at PLS. That work led me to build tools for checking technical answers and support data.
 
-I build Python and browser tools for questions I’ve encountered in support and data review.
+[Portfolio](https://kaivo.info.vn/) · [Five case studies](https://kaivo.info.vn/case-studies/) · [Tiếng Việt](https://kaivo.info.vn/vi/)
 
-## Projects
+## Start with a Vietnamese answer review
 
-| Question | Try the project |
-| --- | --- |
-| Which technical answer follows the evidence? | [EvalLab](https://github.com/DeenV0/evallab) scores paired Vietnamese answers against seven criteria and exports the review as a text report. |
-| Can I trust this spreadsheet export? | [DataCheck](https://github.com/DeenV0/datacheck) exports a checklist of missing values, duplicates and outliers. |
-| Which tickets need attention first? | [TicketLens](https://github.com/DeenV0/ticketlens) ranks overdue tickets and those due within the next hour. |
-| What changed between inventory exports? | [SheetDiff](https://kaivo.info.vn/sheetdiff/) compares two Excel or CSV files by ID and exports a change log. [Source](https://github.com/DeenV0/DeenV0.github.io/tree/main/sheetdiff) |
-| Do my recorded hours match my pay? | [ShiftPay](https://kaivo.info.vn/shiftpay/?lang=en) tracks overnight and split shifts, estimates overtime and exports monthly Excel reports. [Source](https://github.com/DeenV0/DeenV0.github.io/tree/main/shiftpay) |
+A support log contains `T01, T02, T02, T03`. Answer A reports three tickets and lists each unique ID. Answer B reports four. I prefer A because the question asks for distinct tickets. In [EvalLab](https://kaivo.info.vn/case-studies/#lab), you can score both answers and export your reasoning alongside the verdict.
 
-Each project includes synthetic examples and tests. All five demos run in the browser. The first three projects also include Python tools.
+## Selected projects
+
+These examples use synthetic data. The web demos run in your browser. EvalLab, DataCheck and TicketLens also include Python tools.
+
+| Demo | Worked example | Code |
+| --- | --- | --- |
+| [EvalLab](https://kaivo.info.vn/lab/) | [Review Vietnamese responses on seven criteria](https://kaivo.info.vn/case-studies/#lab) | [Python & JS](https://github.com/DeenV0/evallab) |
+| [DataCheck](https://kaivo.info.vn/datacheck/) | [Remove two duplicate rows while preserving a 185-minute ticket](https://kaivo.info.vn/case-studies/#datacheck) | [Python & JS](https://github.com/DeenV0/datacheck) |
+| [TicketLens](https://kaivo.info.vn/ticketlens/) | [Explain 176 additional SLA misses with unchanged resolution times](https://kaivo.info.vn/case-studies/#ticketlens) | [Python & JS](https://github.com/DeenV0/ticketlens) |
+| [SheetDiff](https://kaivo.info.vn/sheetdiff/) | [Trace three field changes across two SKUs](https://kaivo.info.vn/case-studies/#sheetdiff) | [JavaScript](https://github.com/DeenV0/DeenV0.github.io/tree/main/sheetdiff) |
+| [ShiftPay](https://kaivo.info.vn/en/shiftpay/) | [Reconcile a four-hour timesheet gap](https://kaivo.info.vn/case-studies/#shiftpay) | [JavaScript](https://github.com/DeenV0/DeenV0.github.io/tree/main/shiftpay) |
 
 ## Get in touch
 
