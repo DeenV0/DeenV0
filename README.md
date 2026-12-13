@@ -5,17 +5,18 @@ Ho Chi Minh City, Vietnam
 
 I’m Quoc Dien Vo, an IT graduate from the University of Information Technology in Ho Chi Minh City. I spent over two years helping users troubleshoot Windows, hardware and network issues at PLS. My favorite part of support is figuring out what the evidence actually tells us.
 
-I build small Python tools for questions I’ve encountered in support and data review.
+I build Python and browser tools for questions I’ve encountered in support and data review.
 
 ## Projects
 
 | Question | Try the project |
 | --- | --- |
-| Which technical answer follows the evidence? | [EvalLab](https://github.com/DeenV0/evallab) scores paired Vietnamese answers against seven criteria and flags critical errors. |
-| Can I trust this spreadsheet export? | [DataCheck](https://github.com/DeenV0/datacheck) finds missing cells and repeated records in CSV files. |
-| How long do resolved tickets typically take? | [TicketLens](https://github.com/DeenV0/ticketlens) calculates median resolution time and reports open ticket count and volume by category. |
+| Which technical answer follows the evidence? | [EvalLab](https://github.com/DeenV0/evallab) scores paired Vietnamese answers against seven criteria and exports the review as a text report. |
+| Can I trust this spreadsheet export? | [DataCheck](https://github.com/DeenV0/datacheck) exports a checklist of missing values, duplicates and outliers. |
+| Which tickets need attention first? | [TicketLens](https://github.com/DeenV0/ticketlens) ranks overdue tickets and those due within the next hour. |
+| What changed between inventory exports? | [SheetDiff](https://kaivo.info.vn/sheetdiff/) compares two Excel or CSV files by ID and exports a change log. [Source](https://github.com/DeenV0/DeenV0.github.io/tree/main/sheetdiff) |
 
-Each project includes synthetic examples and tests. All three run locally with Python 3.10+ and the standard library.
+Each project includes synthetic examples and tests. All four demos run in the browser. The first three projects also include Python tools.
 
 ## Get in touch
 
