@@ -21,4 +21,4 @@ Each project includes synthetic examples and tests. All three run locally with P
 
 I’m open to remote freelance and part-time work in Vietnamese AI evaluation, data annotation and IT support.
 
-[Try the live demos](https://kaivo.info.vn/) · [LinkedIn](https://www.linkedin.com/in/kai-vo-1603uyd/) · [Portfolio source](https://github.com/DeenV0/DeenV0.github.io)
+[diendev@kaivo.info.vn](mailto:diendev@kaivo.info.vn) · [Try the live demos](https://kaivo.info.vn/) · [LinkedIn](https://www.linkedin.com/in/kai-vo-1603uyd/) · [Portfolio source](https://github.com/DeenV0/DeenV0.github.io)
